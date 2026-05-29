@@ -1,9 +1,10 @@
 ---
 name: Bug Report
-about: 'Create a report to surface a potential issue'
+about: Create a report to surface a potential issue
 title: ''
-labels: bug, needs triage
+labels: bug
 assignees: ''
+
 ---
 
 ## What happens?

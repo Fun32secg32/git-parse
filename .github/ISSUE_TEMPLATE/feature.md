@@ -1,10 +1,12 @@
 ---
 name: Feature Request
-about: 'Suggest a feature/enhancement'
+about: Suggest a feature/enhancement
 title: ''
 labels: enhancement
 assignees: ''
+
 ---
+
 ## Description
 <!--- What is the feature you are interested in? -->
 
